@@ -1,13 +1,13 @@
-# Type
+## Type
 `section`
 
-# What is it?
-The video component renders a video from Vimeo or Youtube
-
-# Props
+## Props
 `src`
 `background`
 `autoplay`
 
-# Screenshot
+## Description
+The video component renders a video from Vimeo or Youtube
+
+## Screenshot
 (Coming soon)

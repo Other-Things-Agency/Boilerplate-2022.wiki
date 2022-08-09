@@ -1,3 +1,6 @@
+# Type
+`section`
+
 # What is it?
 The video component renders a video from Vimeo or Youtube
 

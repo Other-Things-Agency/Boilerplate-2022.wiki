@@ -1,5 +1,5 @@
 ## About
-[Overview](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/about)
+[Overview](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/About-the-Boilerplate)
 
 ***
 ## Components

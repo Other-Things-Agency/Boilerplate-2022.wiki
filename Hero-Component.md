@@ -4,4 +4,7 @@ The video component renders a video from Vimeo or Youtube
 # Props
 `src`
 `background`
-`autoplay` (bool)
+`autoplay`
+
+# Screenshot
+(Coming soon)

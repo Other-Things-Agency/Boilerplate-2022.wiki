@@ -3,9 +3,9 @@
 
 ***
 ## Components
-* [Hero](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/hero)
-* [Gallery](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/gallery)
-* [Video](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/video)
+* [Hero](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Hero)
+* [Gallery](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Gallery)
+* [Video](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Video)
 
 ***
 ## Layouts

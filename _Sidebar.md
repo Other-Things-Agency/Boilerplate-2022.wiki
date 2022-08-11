@@ -15,7 +15,7 @@
 - [otDropdown](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
 - [otTextArea](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
 - [otTextInput](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
-[otForm](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
+- [otForm](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
 
 ### Global
  - [image](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)

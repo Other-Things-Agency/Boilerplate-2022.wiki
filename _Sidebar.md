@@ -36,6 +36,16 @@
 
 
 ### Sections
+- [sectionCarousel](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
+- [sectionGallery](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
+- [sectionGrid](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
+- [sectionHero](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
+- [sectionImageWithText](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
+- [sectionJumbotron](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
+- [sectionTable](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
+- [sectionTestimonials](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
+- [sectionText](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
+- [sectionTimeline](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
 
 ### Structural
 - [flexContainer](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)

@@ -5,8 +5,8 @@
 ## Components
 
 ### Forms
-- [otCheckBox](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
-- [otRadioGroup](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
+- [otCheckBox](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/otCheckBox)
+- [otRadioGroup](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/otRadioGroup)
 - [otSwitch](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
 - [otDatePicker](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
 - [otTimePicker](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)

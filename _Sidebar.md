@@ -36,22 +36,21 @@
 
 
 ### Sections
-- [sectionCarousel](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
-- [sectionGallery](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
-- [sectionGrid](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
-- [sectionHero](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
-- [sectionImageWithText](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
+- [sectionCarousel](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Section-Carousel)
+- [sectionGallery](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Section-Gallery)
+- [sectionGrid](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/)
+- [sectionHero](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Section-Hero)
+- [sectionImageWithText](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Section-Image-with-Text)
 - [sectionJumbotron](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
-- [sectionTable](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
-- [sectionTestimonials](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
-- [sectionText](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
-- [sectionTimeline](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
+- [sectionTable](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Section-Table)
+- [sectionTestimonials](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Section-Testimonials)
+- [sectionText](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Section-Text)
+- [sectionTimeline](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Section-Timeline)
 
 ### Structural
-- [flexContainer](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
-- [gridContainer](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
+- [flexContainer](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Flex-Container)
+- [gridContainer](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Grid-Container)
 
 ***
-## Layouts
 
 ## Theming/Colours

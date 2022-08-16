@@ -13,4 +13,9 @@ Card component used to distinguish from other content.
 
 
 ## Screenshot
-(Coming soon)
+
+Light
+![image](https://user-images.githubusercontent.com/64137529/184970596-2ae35b21-4fdf-4715-84e3-5643513a6958.png)
+
+Dark
+![image](https://user-images.githubusercontent.com/64137529/184970830-900895ee-e120-44ab-8783-54e615db4630.png)

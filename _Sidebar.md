@@ -28,6 +28,7 @@
 - [card](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
 - [horizontalCard](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
 - [imageCard](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
+- [heading](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Heading)
 - [carousel](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Carousel)
 - [gallery](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Gallery)
 - [table](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Table)

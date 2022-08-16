@@ -4,7 +4,7 @@
 ## Props
 - `children`
 - `hasControls`
-- `hasIndicators
+- `hasIndicators`
 
 
 ## Description

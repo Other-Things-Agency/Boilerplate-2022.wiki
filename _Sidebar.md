@@ -19,13 +19,13 @@
 
 ### Global
  - [image](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
- - [otCookieBar](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
+ - [otCookieBar](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/OT-Cookie-Bar)
  - [otLink](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
  - [otText](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
  - [video](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
 
 ### Instances
-- [card](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
+- [card](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Card)
 - [horizontalCard](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
 - [imageCard](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
 - [heading](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Heading)

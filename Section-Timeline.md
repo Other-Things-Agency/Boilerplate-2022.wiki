@@ -10,6 +10,8 @@
 ## Description
 Renders a title and subtitle above a [Timeline](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Timeline) built from the `items` prop
 
+More options will be added in the future such as the ability to specify a horizontal/vertical timeline. Defaults to vertical as of now
+
 ## Screenshot
 
 ### Light

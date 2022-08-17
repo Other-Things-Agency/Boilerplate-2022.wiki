@@ -8,7 +8,7 @@
 
 
 ## Description
-Renders a title and subtitle above a Timeline built from the `items` prop
+Renders a title and subtitle above a [Timeline](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Timeline) built from the `items` prop
 
 ## Screenshot
 

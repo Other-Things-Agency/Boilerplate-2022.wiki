@@ -12,5 +12,9 @@ Renders a title and subtitle above a Timeline built from the `items` prop
 
 ## Screenshot
 
+### Light
+![image](https://user-images.githubusercontent.com/64137529/185064006-11bb1dd7-d489-4afb-acad-2af8d69f5e50.png)
+
+
 ### Dark
 ![image](https://user-images.githubusercontent.com/64137529/185063836-a55c115e-ae3b-465e-b185-11b5d6334f37.png)

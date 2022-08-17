@@ -2,18 +2,19 @@
 `instance`
 
 ## Props
-- `items`
+- `date`
+- `title`
+- `body_text`
 
 
 ## Description
-Renders a Timeline from the passed-in items
+Renders a Timeline instance from the passed in props.
 
-Each item has:
-* date
-* title
-* body_text
-
-More options will be added in the future such as the ability to specify a horizontal/vertical timeline. Defaults to vertical as of now
 
 ## Screenshot
-(Coming soon)
+
+### Light
+![image](https://user-images.githubusercontent.com/64137529/185064691-663f814d-24f2-441e-864b-6666ca395cea.png)
+
+### Dark
+![image](https://user-images.githubusercontent.com/64137529/185064738-38b71281-d647-484c-af70-c1a9c5358bc4.png)

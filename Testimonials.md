@@ -13,4 +13,10 @@ Each Testimonial contains:
 * num_stars - How many stars to display as the person's rating
 
 ## Screenshot
-(Coming soon)
+
+### Light
+![image](https://user-images.githubusercontent.com/64137529/185072705-a8cb2dde-3c0c-4eab-b97e-0f417e510f0a.png)
+
+
+### Dark
+![image](https://user-images.githubusercontent.com/64137529/185072751-7b9a0ed1-6998-4146-83f6-8d1f9f1dc458.png)

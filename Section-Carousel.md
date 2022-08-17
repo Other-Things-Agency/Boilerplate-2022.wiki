@@ -5,6 +5,8 @@
 - `title`
 - `subtitle`
 - `children`
+- `hasControls` - This is passed to the Carousel instance
+- `hasIndicators` - This is passed to the Carousel instance
 
 
 ## Description

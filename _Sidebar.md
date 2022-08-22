@@ -26,8 +26,7 @@
 
 ### Instances
 - [card](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Card)
-- [horizontalCard](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
-- [imageCard](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
+- [imageCard](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Image-Card)
 - [heading](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Heading)
 - [carousel](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Carousel)
 - [gallery](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Gallery)

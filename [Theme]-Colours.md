@@ -10,6 +10,6 @@ Scheme list:
 * errors: rose,
 * backgrounds: slate,
 * headers: gray,
-* borders: slate
+* borders: gray,
 
 The above config is purely for testing and should be updated with something that actually looks nice. 

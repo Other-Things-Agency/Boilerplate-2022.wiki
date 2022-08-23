@@ -54,3 +54,4 @@
 ## Theming
 - [colours](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/%5BTheme%5D-Colours)
 - [headers](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/%5BTheme%5D-Heading)
+- [sections](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/%5BTheme%5D-Sections)

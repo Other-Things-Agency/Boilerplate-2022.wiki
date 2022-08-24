@@ -12,6 +12,24 @@
 Card component used to distinguish from other content.
 
 
+## Theme
+### Light
+* Title colour
+* Body colour
+* Footer colour
+* CTA Background colour
+* CTA colour
+* Border colour
+
+### Dark
+* Title colour
+* Body colour
+* Footer colour
+* CTA Background colour
+* CTA colour
+* Border colour
+
+
 ## Screenshot
 
 ### Light

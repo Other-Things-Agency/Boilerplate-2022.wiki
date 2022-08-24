@@ -1,14 +1,35 @@
 ## Type
 `instance`
 
+
 ## Props
 - `image`
 - `title`
 - `text`
 - `buttonText`
 
+
 ## Description
 Renders a card that contains a clickable (linkable) image, a title, some text and a CTA button
+
+
+## Theme
+### Light
+* Title colour
+* Body colour
+* Footer colour
+* CTA Background colour
+* CTA colour
+* Border colour
+
+### Dark
+* Title colour
+* Body colour
+* Footer colour
+* CTA Background colour
+* CTA colour
+* Border colour
+
 
 ## Screenshot
 

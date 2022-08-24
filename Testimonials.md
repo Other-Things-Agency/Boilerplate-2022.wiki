@@ -13,8 +13,7 @@ Each Testimonial contains:
 * `name` - The persons name
 * `role` - The persons role
 * `body_text` - A short quote from the person
-* `rating_whole_stars` - How many stars to display as the person's rating
-* `rating_partial_stars` - How many partial stars to display as the person's rating
+* `rating` A [Rating](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Rating) instance
 
 
 ## Theme

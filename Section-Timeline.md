@@ -12,6 +12,22 @@ Renders a title and subtitle above a [Timeline](https://github.com/Other-Things-
 
 More options will be added in the future such as the ability to specify a horizontal/vertical timeline. Defaults to vertical as of now
 
+
+## Theme
+Gets default configuration from: https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/%5BTheme%5D-Sections
+
+Common overrides would be:
+### Light
+* Background colour
+* Colour
+* Border colour
+
+### Dark
+* Background colour
+* Color
+* Border colour
+
+
 ## Screenshot
 
 ### Light

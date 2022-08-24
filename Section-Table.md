@@ -5,7 +5,7 @@
 ## Props
 - `title`
 - `subtitle`
-- `table` - The table definition is defined in the CMS
+- `table` - The [Table](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Table) definition is defined in the CMS
 
 
 ## Description

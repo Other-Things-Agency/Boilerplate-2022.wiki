@@ -12,5 +12,21 @@
 ## Description
 Renders a title and subtitle on one side, and an image on the other.
 
+
+## Theme
+Gets default configuration from: https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/%5BTheme%5D-Sections
+
+Common overrides would be:
+### Light
+* Background Colour
+* Color
+* Border Color
+
+### Dark
+* Background Colour
+* Color
+* Border Color
+
+
 ## Screenshot
 (Coming soon)

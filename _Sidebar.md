@@ -46,6 +46,7 @@
 - [sectionTimeline](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Section-Timeline)
 
 ### Structural
+- [header](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Header)
 - [flexContainer](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Flex-Container)
 - [gridContainer](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Grid-Container)
 

@@ -18,6 +18,7 @@
 - [otForm](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/otForm)
 
 ### Global
+ - [button](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Button)
  - [image](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
  - [otCookieBar](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/OT-Cookie-Bar)
  - [otLink](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
@@ -39,7 +40,6 @@
 - [sectionGallery](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Section-Gallery)
 - [sectionHero](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Section-Hero)
 - [sectionImageWithText](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Section-Image-with-Text)
-- [sectionJumbotron](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki)
 - [sectionTable](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Section-Table)
 - [sectionTestimonials](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Section-Testimonials)
 - [sectionText](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Section-Text)

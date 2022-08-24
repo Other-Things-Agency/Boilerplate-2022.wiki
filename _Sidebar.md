@@ -47,6 +47,7 @@
 
 ### Structural
 - [header](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Header)
+- [footer](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Footer)
 - [flexContainer](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Flex-Container)
 - [gridContainer](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Grid-Container)
 

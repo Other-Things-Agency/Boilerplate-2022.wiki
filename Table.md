@@ -9,6 +9,21 @@
 ## Description
 Renders a table based on the passed-in definitions. The table styling can be themed with project colours and spacing
 
+## Theme
+
+### Light
+* Background Colour
+* Table headers Colour
+* Table body Colour
+* Table row borders
+
+### Dark
+* Background Colour
+* Table headers Colour
+* Table body Colour
+* Table row borders
+
+
 ## Screenshot
 
 ### Light

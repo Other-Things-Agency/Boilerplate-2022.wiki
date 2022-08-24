@@ -4,7 +4,7 @@
 ## Props
 - `title`
 - `subtitle`
-- `items`
+- `items` - [Testimonial instances](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Testimonials)
 
 
 ## Description

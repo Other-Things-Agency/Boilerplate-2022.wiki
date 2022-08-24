@@ -11,6 +11,23 @@
 Renders a Timeline instance from the passed in props.
 
 
+## Theme
+
+### Light
+* Date colour
+* Title colour
+* Body text colour
+* Timeline line colour
+* Timeline dot colour
+
+### Dark
+* Date colour
+* Title colour
+* Body text colour
+* Timeline line colour
+* Timeline dot colour
+
+
 ## Screenshot
 
 ### Light

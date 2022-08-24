@@ -1,6 +1,7 @@
 ## Type
 `section`
 
+
 ## Props
 - `title`
 - `subtitle`
@@ -9,6 +10,22 @@
 
 ## Description
 Renders a title and subtitle above a Table instance
+
+
+## Theme
+Gets default configuration from: https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/%5BTheme%5D-Sections
+
+Common overrides would be:
+### Light
+* Background Colour
+* Color
+* Border Color
+
+### Dark
+* Background Colour
+* Color
+* Border Color
+
 
 ## Screenshot
 

@@ -8,7 +8,9 @@
 
 
 ## Description
-Renders a carousel with options to display controls (left/right arrows) and indicators (clickable/link shapes to show how many items are in the carousel, and to be able to switch between Carousel items) 
+Renders a carousel with options to display controls (left/right arrows) and indicators (clickable/link shapes to show how many items are in the carousel, and to be able to switch between Carousel items)
+
+### NOTE: Probably will discontinue this in favour of the Image Gallery, but it does exist if needed
 
 ## Screenshot
 

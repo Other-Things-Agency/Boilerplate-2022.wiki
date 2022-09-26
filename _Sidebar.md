@@ -29,7 +29,7 @@
 - [card](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Card)
 - [imageCard](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Image-Card)
 - [carousel](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Carousel)
-- [gallery](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Gallery)
+- [imageGallery](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Gallery)
 - [table](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Table)
 - [testimonials](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Testimonials)
 - [timeline](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Timeline)

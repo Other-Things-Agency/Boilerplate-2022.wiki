@@ -10,6 +10,3 @@
 
 ## Description
 Renders a flex container with the passed-in configuration with the passed-in children inside it
-
-## Screenshot
-(Coming soon)

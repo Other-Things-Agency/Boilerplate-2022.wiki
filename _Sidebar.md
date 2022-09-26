@@ -33,6 +33,7 @@
 - [newsTicker](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/otNewsTicker)
 - [table](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Table)
 - [testimonials](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Testimonials)
+- [tilt](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Tilt)
 - [timeline](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Timeline)
 
 

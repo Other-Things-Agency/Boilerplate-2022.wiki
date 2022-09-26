@@ -30,6 +30,7 @@
 - [imageCard](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Image-Card)
 - [carousel](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Carousel)
 - [imageGallery](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/otImageGallery)
+- [newsTicker](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/otNewsTicker)
 - [table](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Table)
 - [testimonials](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Testimonials)
 - [timeline](https://github.com/Other-Things-Agency/Boilerplate-2022/wiki/Timeline)

@@ -10,5 +10,3 @@
 ## Description
 Renders a grid with the passed-in configuration with the passed-in children inside
 
-## Screenshot
-(Coming soon)

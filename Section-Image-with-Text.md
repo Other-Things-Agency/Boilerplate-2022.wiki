@@ -29,4 +29,9 @@ Common overrides would be:
 
 
 ## Screenshot
-(Coming soon)
+
+### Light
+![image](https://user-images.githubusercontent.com/64137529/192230875-7aee1aed-d3c5-4353-98b8-23d297768d7f.png)
+
+### Dark
+![image](https://user-images.githubusercontent.com/64137529/192230938-dee69836-1e03-4f0a-8c75-c0b4421ea469.png)

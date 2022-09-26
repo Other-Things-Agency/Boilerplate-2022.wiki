@@ -12,8 +12,8 @@ Renders a bar at the bottom of the page detailing the Cookie policy and allowing
 
 ## Screenshot
 
-### Light - Needs updating
+### Light
 ![image](https://user-images.githubusercontent.com/64137529/185075140-87ea8e27-f086-46ec-bdc8-2055e4cf28fd.png)
 
-### Dark - Needs form text updating
+### Dark
 ![image](https://user-images.githubusercontent.com/64137529/185075162-bad138c5-e417-4fd0-876b-d36ac3d5e1fb.png)
